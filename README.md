@@ -63,7 +63,7 @@ Follow these steps to run the practical exercises on your local machine.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Bhasker-guriro1/SQA-lab-tasks.git
+git clone https://github.com/abdulqadir-004/SQA-lab-tasks.git
 ```
 
 ### 2. Open the Project
@@ -127,22 +127,22 @@ Through these practical exercises, the repository aims to develop skills in:
 | Course | Software Quality Engineering |
 | Instructor | Hassan Raza |
 | University | Sindh Madressatul Islam University (SMIU) |
-| Student | Bhasker Guriro |
+| Student | Abdul Qadir Jakhro |
 | Repository | SQA Lab Tasks |
 | Language | Python |
 
 ## Repository Link
 
-**GitHub:** [SQA-lab-tasks](https://github.com/Bhasker-guriro1/SQA-lab-tasks)
+**GitHub:** [SQA-lab-tasks](https://github.com/abdulqadir-004/SQA-lab-tasks.git)
 
 ## Author
 
-**Bhasker Guriro**
+**Abdul Qadir Jakhro**
 
 Computer Science Student  
 Sindh Madressatul Islam University (SMIU)
 
-GitHub: [@Bhasker-guriro1](https://github.com/Bhasker-guriro1)
+GitHub: [@abdulqadir-004](https://github.com/abdulqadir-004)
 
 ---
 

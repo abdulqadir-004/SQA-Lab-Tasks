@@ -14,20 +14,20 @@ try:
     first_name = wait.until(
         EC.visibility_of_element_located((By.ID, "firstName"))
     )
-    first_name.send_keys("Ali")
+    first_name.send_keys("Abdul")
 
     last_name = driver.find_element(By.ID, "lastName")
-    last_name.send_keys("Khan")
+    last_name.send_keys("Qadir")
 
     email = driver.find_element(By.ID, "userEmail")
-    email.send_keys("Bhasker-Guriro@example.com")
+    email.send_keys("Abdul-Qadir@example.com")
 
     # Select the Male gender option using its associated label.
     male_label = driver.find_element(By.XPATH, "//label[@for='gender-radio-1']")
     male_label.click()
 
     mobile = driver.find_element(By.ID, "userNumber")
-    mobile.send_keys("03001234567")
+    mobile.send_keys("099345467658")
 
     # Verify entered values.
     print("First name:", first_name.get_attribute("value"))

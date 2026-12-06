@@ -22,7 +22,7 @@ try:
     print("Prompt message:", prompt.text)
 
     # Enter your name
-    prompt.send_keys("Bhasker Guriro")
+    prompt.send_keys("Abdul Qadir Jakhro")
 
     # Accept prompt
     prompt.accept()

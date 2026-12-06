@@ -43,7 +43,7 @@ SQA-lab-07/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/Bhasker-guriro1/SQA-lab-tasks.git
+git clone https://github.com/abdulqadir-004/SQA-lab-tasks.git
 ```
 
 2. Navigate to the lab folder:
@@ -66,7 +66,7 @@ python filename.py
 
 ## 👨‍💻 Author
 
-**Bhasker Guriro**
+**Abdul Qadir Jakhro**
 
 BS Computer Science  
 Sindh Madressatul Islam University (SMIU)
@@ -76,7 +76,7 @@ Sindh Madressatul Islam University (SMIU)
 - **Course:** Software Quality Engineering
 - **Lab:** 07
 - **Instructor:** Hassan Raza
-- **Repository:** [SQA Lab Tasks](https://github.com/Bhasker-guriro1/SQA-lab-tasks)
+- **Repository:** [SQA Lab Tasks](https://github.com/abdulqadir-004/SQA-lab-tasks.git)
 
 ---
 

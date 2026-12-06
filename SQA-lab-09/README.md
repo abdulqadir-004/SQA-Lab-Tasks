@@ -43,7 +43,7 @@ SQA-lab-09/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/Bhasker-guriro1/SQA-lab-tasks.git
+git clone https://github.com/abdulqadir-004/SQA-lab-tasks.git
 ```
 
 **2. Navigate to Lab 09**
@@ -68,7 +68,8 @@ Make sure Python and Google Chrome are installed and configured before running t
 
 ## 👨‍💻 Author
 
-**Bhasker Guriro**
+**Abdul Qadir Jakhro**
+
 
 BS Computer Science  
 Sindh Madressatul Islam University (SMIU)
@@ -78,7 +79,7 @@ Sindh Madressatul Islam University (SMIU)
 - **Course:** Software Quality Engineering
 - **Lab:** 09
 - **Instructor:** Hassan Raza
-- **Repository:** [SQA-lab-tasks](https://github.com/Bhasker-guriro1/SQA-lab-tasks)
+- **Repository:** [SQA-lab-tasks](https://github.com/abdulqadir-004/SQA-lab-tasks.git)
 
 ---
 
